@@ -80,7 +80,7 @@ Any commit to `main` updates the live site within a minute or two.
 ## Contact
 
 - **Email:** aimmsconsulting@gmail.com
-- **Phone:** +92-300-498-4896
+- **Phone:** +92-300-498-4892
 - **LinkedIn:** [linkedin.com/in/aimms-consulting-35895439](https://www.linkedin.com/in/aimms-consulting-35895439)
 - **Location:** Lahore, Pakistan
 
