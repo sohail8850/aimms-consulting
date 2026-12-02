@@ -105,35 +105,10 @@ border-top:1px solid var(--line);
 nav ul.open{display:flex;}
 nav ul li a{display:block; padding:12px 0; border-bottom:1px solid var(--line); font-size:14px;}
 nav ul li:last-child a{border-bottom:none;}
-}.nav-toggle{
-display:none;
-background:none;
-border:1px solid var(--line);
-color:var(--ink);
-font-size:22px;
-line-height:1;
-padding:6px 12px;
-cursor:pointer;
-border-radius:4px;
-}
-.nav-toggle:hover,.nav-toggle:focus-visible{color:var(--amber); border-color:var(--amber);}
+.nav-toggle{display:none;}
 @media (max-width:900px){
-nav{flex-wrap:wrap;}
-.nav-toggle{display:block;}
-nav ul{
-display:none;
-flex-direction:column;
-width:100%;
-gap:0;
-padding:8px 0 4px;
-margin-top:12px;
-border-top:1px solid var(--line);
+nav ul{display:none;}
 }
-nav ul.open{display:flex;}
-nav ul li a{display:block; padding:12px 0; border-bottom:1px solid var(--line); font-size:14px;}
-nav ul li:last-child a{border-bottom:none;}
-}
-
 /* ---------- Page hero (subpages) ---------- */
 .page-hero{padding:28px 0 40px; position:relative;}
 .page-hero-row{position:relative;}
@@ -259,8 +234,7 @@ html{scroll-behavior:auto;}
 <div class="brand-name">AIMMS <b>Consulting</b></div>
 </a>
 </div>
-<button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMenu">&#9776;</button>
-<ul id="navMenu">
+<ul>
 <li><a href="#framework">Framework</a></li>
 <li><a href="index.html#services">Services</a></li>
 <li><a href="index.html#approach">Approach</a></li>
@@ -615,19 +589,7 @@ function renderAll(){
 
 renderAll();
 
-<script>
-(function(){
-var btn=document.getElementById('navToggle');
-var menu=document.getElementById('navMenu');
-if(!btn||!menu) return;
-function close(){menu.classList.remove('open');btn.setAttribute('aria-expanded','false');btn.innerHTML='&#9776;';}
-btn.addEventListener('click',function(){
-var open=menu.classList.toggle('open');
-btn.setAttribute('aria-expanded',open);
-btn.innerHTML=open?'&#10005;':'&#9776;';
-});
-menu.addEventListener('click',function(e){ if(e.target.tagName==='A') close(); });
-})();
-</script>
+
+
 </body>
 </html>
